@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+data/
+/data/eventify.json
+node_modules/
+npm-debug.log*
+*.pem
+*.key
+secrets/

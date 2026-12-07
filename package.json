@@ -1,0 +1,13 @@
+{
+  "name": "eventify",
+  "version": "1.0.0",
+  "private": true,
+  "description": "EVENTIFY event discovery and ticket booking demo with optional verified test payments and email",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
